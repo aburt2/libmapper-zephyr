@@ -19,7 +19,7 @@
 
 #include <stdio.h>
 
-int gethostname(char *name, size_t len) {
-    snprintf(name, len, "mcu");
-    return 0;
-}
+// int gethostname(char *name, size_t len) {
+//     snprintf(name, len, "mcu");
+//     return 0;
+// }
