@@ -188,6 +188,10 @@ void oscBundle::fast_send(lo_address a, lo_server from) {
     }
 }
 
+void oscBundle::send_serialise(lo_address a, lo_server from, char *data, size_t len) {
+    lo_send_serialised_bundle_from(a, from, data, len);
+}
+
 
 int oscBundle::serialise() {
     if (data_len > MAX_BUNDLE_SIZE) {

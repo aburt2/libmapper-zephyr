@@ -62,6 +62,7 @@ class oscBundle {
         // Send data
         void send(lo_address a, lo_server from);
         void fast_send(lo_address a, lo_server from);
+        void send_serialise(lo_address a, lo_server from, char *data, size_t len);
 };
 
 #endif
